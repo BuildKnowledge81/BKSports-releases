@@ -18,7 +18,7 @@ Made for **Android TV** and **Apple TV**, with phone versions too.
 
 ## What is BKSports?
 
-BKSports was inspired by the Apple Sports app - a clean and efficent design to get the game scores and stats you want to see. But it was missing one thing... a watch button. This app is your IPTV subscription integrated into a scoreboard. Browse, pick a game and watch. Features added to keep you in the action and still not miss out. Access live games, game stats and alternative channels from your playlist all while you remain on the full screen. Alerts when your favorite teams score, specific game alerts and the ability to go back in time replay that amazing play.
+BKSports was inspired by the Apple Sports app - a clean and efficient design to get the game scores and stats you want to see. But it was missing one thing... a watch button. This app is your IPTV subscription integrated into a scoreboard. Browse, pick a game and watch. Features added to keep you in the action and still not miss out. Access live games, game stats and alternative channels from your playlist all while you remain on the full screen. Alerts when your favorite teams score, specific game alerts and the ability to go back in time to replay that amazing play.
 
 > **Bring your own playlist.** BKSports doesn't come with any channels. You add your own IPTV subscription (an Xtream Codes login from your provider). Scores and game info work without one.
 
@@ -40,7 +40,7 @@ The download links above always point to the **newest version**. Older versions 
 ## ✨ Features
 
 ### Scores from every league you follow
-Pick your favorite leagues and teams. Home combines today's games from your leagues, with your teams first, live scores, and a **Watch** button on every game. Want to go few other things while watching? An internal PIP mini player keeps the game going in the corner while you browse.
+Pick your favorite leagues and teams. Home combines today's games from your leagues, with your teams first, live scores, and a **Watch** button on every game. Want to do a few other things while watching? An internal PIP mini player keeps the game going in the corner while you browse.
 
 <table>
 <tr>
@@ -50,9 +50,9 @@ Pick your favorite leagues and teams. Home combines today's games from your leag
 </table>
 
 ### Your channels, with the guide
-Live TV lists your playlist's categories and channels with what's on now. Long press a channels to keep them in **Favorites** at the top, hide categories you never watch.
+Live TV lists your playlist's categories and channels with what's on now. Long press a channel to keep it in **Favorites** at the top, and hide categories you never watch.
 
-<img src="screenshots/live-tv.jpg" alt="Live TV with categories, channels and the guide data - there is no tradition EPG like some apps provide." width="900">
+<img src="screenshots/live-tv.jpg" alt="Live TV with categories, channels and the guide data - there is no traditional EPG grid like some apps provide." width="900">
 
 ### A full-screen player that keeps the scores close
 Everything is one press away while you watch: the game's other channels, every live score, your recent channels and games, and the stats.
@@ -84,13 +84,13 @@ Team stats, box scores, play-by-play and standings for the game you're watching,
 
 ### And more
 - ⏪ **Rewind live TV:** Pause and go back on live channels.
-- 🕘 **Game Replays:** Rewatched finished games on channels that catch up - based on your provider.
-- 🔔 **Game alerts:** Games starting, scoring plays, close finishes and final scores. Can be spoiler-free and can also keep on a delay for feeds that run behind.
+- 🕘 **Game Replays:** Rewatch finished games on channels that offer catch-up - based on your provider.
+- 🔔 **Game alerts:** Games starting, scoring plays, close finishes and final scores. Can be spoiler-free and can also be delayed for feeds that run behind.
 - 🧩 **Multiview and Picture in Picture:** watch several games at once, with different layouts, whatever suits your needs.
-- 📱 **Web Remote:** View the games on your phone, tablet or laptop and pick a game to send to your TV. All done through a local page created from the device and access only on your network.
-- ✉️ **Messages** (EXPERIMENTAL) - Receive message from your provider (maintenance, new channels, updates) when you add their Message PIN. 
-- 💾 **Settings Export:** save your whole setup to an external device (phone, laptop, etc) and bring it to another TV, Android TV or Apple TV. 
-- 🎨 **Themes**, don't like the green, change to other colors offered.
+- 📱 **Web Remote:** View the games on your phone, tablet or laptop and pick a game to send to your TV. All done through a local page created by the TV and accessible only on your network.
+- ✉️ **Messages** (EXPERIMENTAL) - Receive messages from your provider (maintenance, new channels, updates) when you add their Message PIN.
+- 💾 **Settings Export:** save your whole setup to an external device (phone, laptop, etc.) and bring it to another TV, Android TV or Apple TV.
+- 🎨 **Themes:** don't like the green? Change to one of the other colours offered.
 
 <table>
 <tr>
@@ -103,7 +103,7 @@ Team stats, box scores, play-by-play and standings for the game you're watching,
 
 ## 📲 Install
 
-### Android TV / Google TV / Fire TV 
+### Android TV / Google TV / Fire TV
 1. On your TV, install **Downloader** (by AFTVnews) from the app store.
 2. Let Downloader install apps:
    - **Android TV / Google TV:** Settings › Apps › Security & restrictions › Unknown sources › Downloader.
@@ -121,9 +121,9 @@ Team stats, box scores, play-by-play and standings for the game you're watching,
 2. Open the file and allow your browser to install apps when asked.
 
 ### Apple TV (tvOS): sideloading required
-> ⚠️ BKSports isn't on the App Store. It never will be. On Apple TV it has to be **sideloaded**
+> ⚠️ BKSports isn't on the App Store. It never will be. On Apple TV it has to be **sideloaded**.
 
-There are multiple ways to get this done, I would recommend using a service like Signulous that provides a certificate and a web option. Download the .ipa or add the download url link and upload it and then install to push to your Apple TV. 
+There are multiple ways to get this done. I would recommend using a service like Signulous that provides a certificate and a web option: download the .ipa (or paste the download link), upload it, then install to push it to your Apple TV.
 
 The exact steps depend on the tool you use: follow its own guide.
 
@@ -145,20 +145,20 @@ The first time BKSports opens, a welcome screen offers three ways to set up:
 
 1. **Scan the QR code with your phone:** enter your playlist on the phone, then pick your favorite leagues, teams and which categories show. Your phone needs to be on the same Wi-Fi as the TV.
 2. **Set Up on This TV:** the same four steps with the remote.
-3. **Bring In a Settings File:** settings file saved from another TV come straight in, playlist and all.
+3. **Bring In a Settings File:** a settings file saved from another TV comes straight in, playlist and all.
 
 You can change everything later in **Settings**.
 
 ### Handy remote shortcuts while watching
 | Press | Does |
 |:--|:--|
-| **↑** | Channels List for the game/category you are watching |
-| **↓** | Player Options |
-| **←** | Recent Channel List |
+| **↑** | Channel list for the game/category you are watching |
+| **↓** | Player options |
+| **←** | Recent channel list |
 | **→** | Switch to the last channel |
 | **↑ ↑** (press twice) | Score ticker |
 | **↓ ↓** (press twice) | Game stats (if you are watching a game that has matched channels) |
-| **Hold Select** | This is an remote action used through the app, most times it will bring up an additional menu |
+| **Hold Select** | A remote action used throughout the app; most times it brings up an additional menu |
 
 These are the defaults. Each one is shown on screen while the controls are up, and you can change them in **Settings › Remote**.
 
@@ -175,19 +175,19 @@ BKSports doesn't supply channels. Add your IPTV playlist in **Settings › Profi
 <details>
 <summary><b>The QR code page won't open on my phone.</b></summary>
 
-Make sure your phone is on the same Wi-Fi network as the TV (not mobile data), then scan the code again. THIS RUNS LOCALLY ON YOUR NETWORK ONLY PEOPLE ON YOUR WIFI CAN ACCESS
+Make sure your phone is on the same Wi-Fi network as the TV (not mobile data), then scan the code again. This runs locally on your network: only people on your Wi-Fi can access it.
 </details>
 
 <details>
 <summary><b>A channel won't play or keeps freezing.</b></summary>
 
-Try another channel for the same game from the Channels panel, there is a channel health check for each in the list, hang there and select on that has "On Air". With **Automatic Failover** on (Settings › Player), the app switches to another channel by itself when a stream dies or you open a dead channel.
+Try another channel for the same game from the Channels panel. Each channel in the list has a health check: wait a moment, then select one that shows "On Air". With **Automatic Failover** on (Settings › Player), the app switches to another channel by itself when a stream dies or you open a dead channel.
 </details>
 
 <details>
 <summary><b>The Apple TV / iPhone app stopped opening.</b></summary>
 
-Depending on your sideloading method, it could be that the signature has probably expired (after 7 days with a free Apple ID). Sideload it again using the method you used prior.
+Depending on your sideloading method, the signature has probably expired (after 7 days with a free Apple ID). Sideload it again using the method you used before.
 </details>
 
 <details>
