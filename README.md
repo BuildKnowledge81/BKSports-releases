@@ -130,7 +130,7 @@ The exact steps depend on the tool you use: follow its own guide.
 ### iPhone / iPad (iOS): sideloading required
 > ⚠️ Same as Apple TV: BKSports has to be **sideloaded** with your own Apple ID.
 
-1. Download `BKSports-AppleMobile.ipa` from [Releases](../../releases).
+1. Download `BKSports-AppleMobile.ipa - Coming Soon` 
 2. Install it with a sideloading tool such as **AltStore** or **Sideloadly**.
 3. On the iPhone, trust your Apple ID under **Settings › General › VPN & Device Management**.
 4. If iOS asks, turn on **Developer Mode** under **Settings › Privacy & Security**, then restart.
