@@ -29,9 +29,9 @@ BKSports was inspired by the Apple Sports app - a clean and efficient design to 
 | Device | File | Install |
 |:--|:--|:--|
 | 📺 **Android TV** · Google TV · Fire TV | [`BKSports-AndroidTV.apk`](https://github.com/BuildKnowledge81/BKSports-releases/releases/latest/download/BKSports-AndroidTV.apk) | [Steps](#android-tv--google-tv--fire-tv) |
-| 📱 **Android** phone / tablet | `Coming Soon` | [Steps](#android-phone--tablet) |
+| 📱 **Android** phone / tablet | [`BKSports-AndroidMobile.apk`](https://github.com/BuildKnowledge81/BKSports-releases/releases/download/v1.1/BKSports-AndroidMobile.apk) | [Steps](#android-phone--tablet) |
 | 🍎 **Apple TV** (tvOS) | [`BKSports-AppleTV.ipa`](https://github.com/BuildKnowledge81/BKSports-releases/releases/latest/download/BKSports-AppleTV.ipa) | ⚠️ [Sideloading required](#apple-tv-tvos--sideloading-required) |
-| 🍎 **iPhone / iPad** (iOS) | `Coming Soon` | ⚠️ [Sideloading required](#iphone--ipad-ios--sideloading-required) |
+| 🍎 **iPhone / iPad** (iOS) | [`BKSports-AppleMobile.ipa`](https://github.com/BuildKnowledge81/BKSports-releases/releases/download/v1.1/BKSports-AppleMobile.ipa) | ⚠️ [Sideloading required](#iphone--ipad-ios--sideloading-required) |
 
 The download links above always point to the **newest version**. Older versions and what changed in each are on the [Releases](../../releases) page.
 
@@ -91,7 +91,7 @@ Team stats, box scores, play-by-play and standings for the game you're watching,
 - ✉️ **Messages** (EXPERIMENTAL) - Receive messages from your provider (maintenance, new channels, updates) when you add their Message PIN.
 - 💾 **Settings Export:** save your whole setup to an external device (phone, laptop, etc.) and bring it to another TV, Android TV or Apple TV.
 - 🎨 **Themes:** don't like the green? Change to one of the other colours offered.
-
+- 🔒 **VPN Integration*** Add your WireGuard config file to have the streams pass through the VPN
 <table>
 <tr>
 <td width="50%"><img src="screenshots/web-remote.jpg" alt="Web Remote QR code"><br><sub><b>Web Remote:</b> scan the code with your phone to pick what plays on the TV.</sub></td>
@@ -117,8 +117,8 @@ Team stats, box scores, play-by-play and standings for the game you're watching,
 **Updating:** do the same again. Your settings, favorites and playlist stay.
 
 ### Android phone / tablet
-1. Open this page on your phone and download 'Coming Soon'.
-2. Open the file and allow your browser to install apps when asked.
+1. Open this page on your phone and download [`BKSports-AndroidMobile.apk`](https://github.com/BuildKnowledge81/BKSports-releases/releases/download/v1.1/BKSports-AndroidMobile.apk).
+2. Open the file and install. 
 
 ### Apple TV (tvOS): sideloading required
 > ⚠️ BKSports isn't on the App Store. It never will be. On Apple TV it has to be **sideloaded**.
