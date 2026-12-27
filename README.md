@@ -18,7 +18,7 @@ Made for **Android TV** and **Apple TV**, with phone versions too.
 
 ## What is BKSports?
 
-BKSports was inspired by the Apple Sports app - a clean and efficient design to get the game scores and stats you want to see. But it was missing one thing... a watch button. This app is your IPTV subscription integrated into a scoreboard. Browse, pick a game and watch. Features added to keep you in the action and still not miss out. Access live games, game stats and alternative channels from your playlist all while you remain on the full screen. Alerts when your favorite teams score, specific game alerts and the ability to go back in time to replay that amazing play.
+BKSports was inspired by the Apple Sports app - a clean and efficient design to get the game scores and stats you want to see. But it was missing one thing... a watch button. This app is your IPTV subscription integrated into a scoreboard. Browse, pick a game and watch. Features added to keep you in the action and still not miss out. Access live games, game stats and alternative channels from your playlist all while you remain on the full screen. Alerts when your favorite teams score, specific game alerts and the ability to go back in time to replay that amazing play. (Disclaimer: My great ideas coded with AI)
 
 > **Bring your own playlist.** BKSports doesn't come with any channels. You add your own IPTV subscription (an Xtream Codes login from your provider). Scores and game info work without one.
 
